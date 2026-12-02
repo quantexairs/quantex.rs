@@ -10,7 +10,7 @@
  *   idea_submitted     the idea form was sent (GA4 key event)
  *   project_click      a link to one of the portfolio sites; props: project
  *   outbound_click     any other external link; props: host
- *   contact_click      mailto or tel link; props: kind
+ *   contact_click      mailto, tel or WhatsApp; props: channel (email, phone, whatsapp); WhatsApp adds topic, ref
  *   faq_open           a FAQ question was opened; props: question
  *   video_play         an explainer video was started (once per page view); props: video (seo, aeo)
  *   video_complete     an explainer video played to the end; props: video
@@ -53,9 +53,9 @@
     }
   }
 
-  function send(event, props) {
+  function send(event, props, opts) {
     window.gtag('event', event, props);
-    if (window.posthog && window.posthog.capture) window.posthog.capture(event, props);
+    if (window.posthog && window.posthog.capture) window.posthog.capture(event, props, opts);
   }
 
   function loadPosthog() {
@@ -91,16 +91,17 @@
       window.gtag('config', GA_ID, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
     }
     loadPosthog();
-    queue.splice(0).forEach(function (q) { send(q[0], q[1]); });
+    queue.splice(0).forEach(function (q) { send(q[0], q[1], q[2]); });
   }
 
-  window.qxTrack = function (event, props) {
+  // opts is passed to posthog.capture, for example { send_instantly: true } for a click that leaves the page.
+  window.qxTrack = function (event, props, opts) {
     var c = read();
     if (!c || !c.analytics) return; // no consent, no tracking
     var full = { page: location.pathname };
     for (var k in props || {}) full[k] = props[k];
-    if (!loaded) queue.push([event, full]);
-    else send(event, full);
+    if (!loaded) queue.push([event, full, opts]);
+    else send(event, full, opts);
   };
 
   // ---------------------------------------------------------------- consent banner
@@ -180,8 +181,8 @@
     if (!a) return;
     var href = a.getAttribute('href') || '';
     if (/#ideja$/.test(href)) { window.qxTrack('cta_click', { location: place(a), label: label(a) }); return; }
-    if (/^mailto:/i.test(href)) { window.qxTrack('contact_click', { kind: 'email' }); return; }
-    if (/^tel:/i.test(href)) { window.qxTrack('contact_click', { kind: 'phone' }); return; }
+    if (/^mailto:/i.test(href)) { window.qxTrack('contact_click', { channel: 'email' }); return; }
+    if (/^tel:/i.test(href)) { window.qxTrack('contact_click', { channel: 'phone' }); return; }
     if (/^https?:/i.test(href) && a.hostname && a.hostname !== location.hostname) {
       var host = a.hostname.replace(/^www\./, '');
       if (PROJECTS.indexOf(host) >= 0) window.qxTrack('project_click', { project: host });
