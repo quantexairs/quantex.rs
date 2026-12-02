@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/assets/favicon.ico" sizes="any" /><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <title>Stranica nije pronađena | Quantex</title>
+  <meta name="description" content="Stranica koju tražiš ne postoji ili je premeštena. Vrati se na početnu ili pogledaj naše usluge." />
+  <meta name="robots" content="noindex,follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" /><link rel="stylesheet" href="/css/animations.css" /><link rel="stylesheet" href="/css/responsive.css" /><link rel="stylesheet" href="/css/pages.css" /><link rel="stylesheet" href="/css/brand.css" />
+</head>
+<body>
+  <header class="site-header scrolled" id="site-header"><nav class="nav-container" aria-label="Glavna navigacija"><a href="/index.html" class="nav-logo"><img src="/assets/quantex-logo.svg" alt="Quantex" class="nav-logo-img" /></a><button class="nav-toggle" id="navToggle" aria-label="Otvori meni" aria-expanded="false" aria-controls="navMenu"><span class="toggle-bar"></span><span class="toggle-bar"></span><span class="toggle-bar"></span></button><ul class="nav-links" id="navMenu" role="list"><li><a href="/index.html#usluge" class="nav-link">Usluge</a></li><li><a href="/cenovnik.html" class="nav-link">Cenovnik</a></li><li><a href="/case-studies.html" class="nav-link">Projekti</a></li><li><a href="/blog/index.html" class="nav-link">Blog</a></li><li><a href="/index.html#ideja" class="nav-cta-btn">Pošalji svoju ideju</a></li></ul></nav></header>
+  <main id="main-content">
+    <section class="page-hero"><div class="container page-hero-inner"><div class="page-tag">Greška 404</div><h1 class="page-h1">Stranica nije pronađena</h1><p class="page-intro">Link koji si otvorio ne postoji ili je stranica premeštena. Nastavi sa početne ili pogledaj cenovnik.</p><p><a href="/index.html" class="btn btn-primary">Na početnu</a> <a href="/cenovnik.html" class="btn btn-secondary">Cenovnik</a></p></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="/index.html" class="nav-logo footer-logo"><img src="/assets/quantex-logo.svg" alt="Quantex" class="nav-logo-img" /></a><p class="footer-tagline">Digitalni partner za ljude koji žele da rade i zarađuju od onoga što vole.</p><a href="mailto:office@quantex.rs" class="footer-contact-link">office@quantex.rs</a></div><nav class="footer-nav"><h4 class="footer-nav-title">Quantex</h4><ul><li><a href="/index.html#usluge" class="footer-link">Usluge</a></li><li><a href="/cenovnik.html" class="footer-link">Cenovnik</a></li><li><a href="/case-studies.html" class="footer-link">Projekti</a></li><li><a href="/blog/index.html" class="footer-link">Blog</a></li></ul></nav><div class="footer-legal"><h4 class="footer-nav-title">Pravno</h4><ul><li><a href="/politika-privatnosti.html" class="footer-link">Politika privatnosti</a></li><li><a href="/uslovi-koriscenja.html" class="footer-link">Uslovi korišćenja</a></li></ul></div></div><div class="footer-bottom"><p class="footer-copyright">&copy; <span id="copyright-year"></span> Quantex.</p><p class="footer-location">Beograd • Radimo širom Balkana</p></div></div></footer>
+  <script src="/js/analytics.js" defer></script>
+  <script src="/js/animations.js" defer></script><script src="/js/main.js" defer></script>
+  <script>
+    // Broken link: one event with the missing path (page) and the page that linked to it. Only after consent, like every event.
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof window.qxTrack === 'function') window.qxTrack('page_not_found', { referrer: (document.referrer || '').slice(0, 200) });
+    });
+  </script>
+</body></html>
