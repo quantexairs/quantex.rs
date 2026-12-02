@@ -198,6 +198,7 @@
     if (/#ideja$/.test(href)) { window.qxTrack('cta_click', { location: place(a), label: label(a) }); return; }
     if (/^mailto:/i.test(href)) { window.qxTrack('contact_click', { channel: 'email' }); return; }
     if (/^tel:/i.test(href)) { window.qxTrack('contact_click', { channel: 'phone' }); return; }
+    if (a.closest('.wa')) return; // WhatsApp widget: js/whatsapp.js sends its own contact_click
     if (/^https?:/i.test(href) && a.hostname && a.hostname !== location.hostname) {
       var host = a.hostname.replace(/^www\./, '');
       if (PROJECTS.indexOf(host) >= 0) window.qxTrack('project_click', { project: host });
