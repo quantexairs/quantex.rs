@@ -192,7 +192,7 @@
       });
     });
 
-    // Stay clear of the cookie banner, and on phones of buttons that sit in the corner (calls to action, form submit).
+    // Stay clear of the cookie banner, and of buttons that sit under the corner (calls to action, form submit), on every screen size.
     var lift = function () {
       var b = document.getElementById('consent');
       var visible = !!b && !b.hidden;
@@ -217,8 +217,7 @@
       var io = null;
       var targets = document.querySelectorAll('.btn, .form-submit-btn, button[type="submit"]');
       var apply = function () {
-        var narrow = window.matchMedia('(max-width:640px)').matches;
-        if (narrow && inBand.size) wrap.setAttribute('data-away', ''); else wrap.removeAttribute('data-away');
+        if (inBand.size) wrap.setAttribute('data-away', ''); else wrap.removeAttribute('data-away');
       };
       var watch = function () {
         if (io) io.disconnect();
@@ -228,12 +227,12 @@
         var left = Math.max(0, window.innerWidth - 80);
         io = new IntersectionObserver(function (entries) {
           entries.forEach(function (en) {
-            if (wrap.contains(en.target)) return;
+            if (wrap.contains(en.target) || en.target.closest('#consent')) return; // the banner is handled by lift()
             if (en.isIntersecting) inBand.add(en.target); else inBand.delete(en.target);
           });
           apply();
         }, { rootMargin: '-' + top + 'px 0px 0px -' + left + 'px' });
-        targets.forEach(function (t) { if (!wrap.contains(t)) io.observe(t); });
+        targets.forEach(function (t) { if (!wrap.contains(t) && !t.closest('#consent')) io.observe(t); });
         apply();
       };
       watch();
