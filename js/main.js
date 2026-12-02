@@ -332,6 +332,14 @@
       setSubmitLoading(submitBtn, true);
 
       const formData = new FormData(form);
+      // Short id and campaign tag: they go into the email, and the id also into the PostHog event,
+      // so a lead in the inbox can be matched to its session.
+      const abc = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      const inquiryId = [...crypto.getRandomValues(new Uint8Array(5))].map(b => abc[b % abc.length]).join('');
+      formData.set('inquiry_id', inquiryId);
+      formData.set('subject', (formData.get('subject') || 'Nova poslovna ideja') + ' #' + inquiryId);
+      const source = typeof window.qxSource === 'function' ? window.qxSource() : '';
+      if (source) formData.set('source', source);
       fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         body: formData
@@ -351,7 +359,8 @@
             if (typeof window.qxTrack === 'function') {
               window.qxTrack('idea_submitted', {
                 stage: formData.get('stage') || '',
-                needs: formData.get('needs') || ''
+                needs: formData.get('needs') || '',
+                inquiry_id: inquiryId
               });
             }
           } else {

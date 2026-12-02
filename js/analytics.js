@@ -53,6 +53,21 @@
     }
   }
 
+  // Campaign tag from the landing URL (utm_source / utm_medium). Kept for the visit only (sessionStorage),
+  // so the inquiry email says where the visitor came from. Never sent anywhere else.
+  window.qxSource = function () {
+    try {
+      var q = new URLSearchParams(location.search);
+      var clean = function (v) { return (v || '').replace(/[^a-z0-9_.-]/gi, '').slice(0, 40); };
+      var fresh = [clean(q.get('utm_source')), clean(q.get('utm_medium'))].filter(Boolean).join(' / ');
+      if (fresh) sessionStorage.setItem('qx_source', fresh);
+      return sessionStorage.getItem('qx_source') || '';
+    } catch (e) {
+      return '';
+    }
+  };
+  window.qxSource();
+
   function send(event, props, opts) {
     window.gtag('event', event, props);
     if (window.posthog && window.posthog.capture) window.posthog.capture(event, props, opts);
