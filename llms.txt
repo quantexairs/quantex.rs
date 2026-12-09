@@ -55,6 +55,7 @@ Pregled projekata: https://quantex.rs/case-studies
 - [Cenovnik](https://quantex.rs/cenovnik)
 - [Vodič od ideje do sajta](https://quantex.rs/vodic)
 - [Blog za male i samostalne biznise](https://quantex.rs/blog/)
+- [Koliko košta izrada sajta za mali biznis](https://quantex.rs/blog/koliko-kosta-izrada-sajta): od čega zavisi cena sajta, troškovi posle lansiranja (hosting, domen, održavanje), kako uporediti ponude i šta ulazi u Quantex sajt od €500.
 
 ## Kontakt
 
