@@ -247,3 +247,7 @@ body { background: var(--bg-base); color: var(--text-primary); }
 .site-footer .footer-social-link span { font-style: normal; }
 .site-footer .footer-social-link:hover { color: #fff; }
 .site-footer .footer-brand .footer-contact-link { display: block; }
+
+/* LCP: naslov i uvod se vide odmah, ostaje samo blagi pokret (fade od nule odlaže LCP) */
+h1.animate-fade-up, .page-intro.animate-fade-up { animation-name: rise-in; }
+@keyframes rise-in { from { transform: translateY(14px); } to { transform: none; } }
