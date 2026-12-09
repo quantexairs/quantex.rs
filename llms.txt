@@ -61,6 +61,7 @@ Pregled projekata: https://quantex.rs/case-studies
 - Web: https://quantex.rs
 - Email: office@quantex.rs
 - Instagram: https://www.instagram.com/quantex.rs/
+- WhatsApp i telefon: +381 69 2410747
 - Slanje ideje: https://quantex.rs/#ideja
 - Lokacija tima: Beograd, Srbija
 - Jezik aktivne verzije sajta: srpski

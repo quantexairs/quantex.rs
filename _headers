@@ -1,5 +1,27 @@
+# Cloudflare Pages zaglavlja. Pravila se sabiraju: stranica dobija sva pravila čija putanja odgovara.
+
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+# Fontovi, slike i video se ne menjaju pod istim imenom: dugo keširanje.
+/assets/*
+  Cache-Control: public, max-age=2592000
+
+# CSS i JS nemaju verziju u imenu: kratko keširanje, posle provera sa serverom.
+/css/*
+  Cache-Control: public, max-age=3600, must-revalidate
+/js/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# Medije za Instagram preuzima Meta: neka budu sveže posle zamene.
+/social/*
+  Cache-Control: public, max-age=300
+
 /podaci-o-firmi
   X-Robots-Tag: noindex, nofollow, noarchive
-
 /podaci-o-firmi.html
   X-Robots-Tag: noindex, nofollow, noarchive
