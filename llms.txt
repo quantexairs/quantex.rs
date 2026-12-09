@@ -6,19 +6,19 @@ Quantex preuzima digitalni deo rada kako bi se klijent bavio svojim zanatom, spo
 
 ## Osnovna ponuda
 
-- [Izrada sajta](https://quantex.rs/usluge/izrada-sajtova.html): Standardni poslovni sajt košta €500 jednokratno. Obuhvata dogovorenu strukturu i sadržaj, dizajn, mobilni prikaz, tehnički SEO i AEO osnove, kao i besplatan hosting zauvek (bez godišnje ni mesečne naknade za hosting). Prva verzija je spremna za 7 dana od dogovorenog obima i prijema osnovnih informacija. Plaćanje je 50% na početku i 50% pred lansiranje.
-- [SEO i AEO](https://quantex.rs/usluge/seo.html): SEO i AEO su uključeni u svaki sajt od prvog dana. Sajt treba da bude pregledan za čoveka, razumljiv za pretraživače i koristan kao izvor jasnih odgovora za AI sisteme.
-- [Objašnjenje AEO optimizacije](https://quantex.rs/usluge/aeo.html): AEO obuhvata jasne činjenice o biznisu, direktne odgovore, FAQ sadržaj i strukturirane podatke. Ne garantujemo citiranje u AI odgovorima ni određenu poziciju u pretrazi.
+- [Izrada sajta](https://quantex.rs/usluge/izrada-sajtova): Standardni poslovni sajt košta €500 jednokratno. Obuhvata dogovorenu strukturu i sadržaj, dizajn, mobilni prikaz, tehnički SEO i AEO osnove, kao i besplatan hosting zauvek (bez godišnje ni mesečne naknade za hosting). Prva verzija je spremna za 7 dana od dogovorenog obima i prijema osnovnih informacija. Plaćanje je 50% na početku i 50% pred lansiranje.
+- [SEO i AEO](https://quantex.rs/usluge/seo): SEO i AEO su uključeni u svaki sajt od prvog dana. Sajt treba da bude pregledan za čoveka, razumljiv za pretraživače i koristan kao izvor jasnih odgovora za AI sisteme.
+- [Objašnjenje AEO optimizacije](https://quantex.rs/usluge/aeo): AEO obuhvata jasne činjenice o biznisu, direktne odgovore, FAQ sadržaj i strukturirane podatke. Ne garantujemo citiranje u AI odgovorima ni određenu poziciju u pretrazi.
 - [Video: SEO objašnjen bez žargona](https://quantex.rs/assets/videos/quantex-seo.mp4): 31 sekunda, bez zvuka, sa tekstom na ekranu. Na primeru fotografa iz Pančeva objašnjava kako Google može jasnije da razume šta radiš, gde si i zašto si dobar izbor. Ilustrativan primer, bez garancije pozicije.
 - [Video: AEO objašnjen bez žargona](https://quantex.rs/assets/videos/quantex-aeo.mp4): 31 sekunda, bez zvuka, sa tekstom na ekranu. Na primeru fotografa iz Pančeva objašnjava kako AI asistenti mogu lakše da razumeju ponudu. Ilustrativan primer, bez garancije preporuke.
 
 ## Opcione, modularne usluge
 
-- [Sadržaj za sajt i društvene mreže](https://quantex.rs/usluge/sadrzaj.html): €12 po objavi. Klijent dobija blog tekst napisan i postavljen na njegov sajt, carousel od 5 do 7 slika i caption za Instagram, Facebook i LinkedIn. Preporučen ritam je 2 do 4 objave mesečno radi kontinuiranog SEO, AEO i sadržaja za klijente, ali objave se naručuju bez ikakve obaveze.
-- [Vođenje reklama](https://quantex.rs/usluge/reklame.html): €100 mesečno za vođenje dogovorenih Google ili Meta kampanja. Budžet za prikazivanje oglasa je odvojen i klijent ga plaća direktno platformi. Nema garancije broja klijenata ili zarade.
-- [Plan i vizuelni identitet](https://quantex.rs/usluge/plan-i-identitet.html): Opciona pomoć oko oblikovanja ponude, publike, konkurencije, praktičnog plana za prvih 90 dana, osnovnog logotipa i vizuelnih smernica. Foto i video produkcija dostupna je preko partnerskog tima. Cena zavisi od obima.
-- [Web aplikacije i automatizacija](https://quantex.rs/usluge/web-aplikacije.html): Zakazivanje, korisnički nalozi, interni alati, integracije i AI automatizacija samo kada biznis ima konkretnu potrebu. Cena i rok zavise od obima.
-- [AI asistent za Instagram poruke](https://quantex.rs/usluge/ai-asistent-za-poruke.html): Mesečna usluga koja odgovara na Instagram poruke klijenata na osnovu podataka o biznisu (usluge, cene, radno vreme, česta pitanja), dogovara termine, šalje potrebne informacije i čuva podatke o upitima. Akcijska cena €70 mesečno do 31. decembra 2026, redovna cena €150 mesečno. Nema cene postavljanja ni ugovora na određeni period, otkazivanje kad klijent želi. Potreban je Instagram nalog Business ili Creator povezan sa Facebook stranicom. Nema garancije broja upita, termina ili zarade.
+- [Sadržaj za sajt i društvene mreže](https://quantex.rs/usluge/sadrzaj): €12 po objavi. Klijent dobija blog tekst napisan i postavljen na njegov sajt, carousel od 5 do 7 slika i caption za Instagram, Facebook i LinkedIn. Preporučen ritam je 2 do 4 objave mesečno radi kontinuiranog SEO, AEO i sadržaja za klijente, ali objave se naručuju bez ikakve obaveze.
+- [Vođenje reklama](https://quantex.rs/usluge/reklame): €100 mesečno za vođenje dogovorenih Google ili Meta kampanja. Budžet za prikazivanje oglasa je odvojen i klijent ga plaća direktno platformi. Nema garancije broja klijenata ili zarade.
+- [Plan i vizuelni identitet](https://quantex.rs/usluge/plan-i-identitet): Opciona pomoć oko oblikovanja ponude, publike, konkurencije, praktičnog plana za prvih 90 dana, osnovnog logotipa i vizuelnih smernica. Foto i video produkcija dostupna je preko partnerskog tima. Cena zavisi od obima.
+- [Web aplikacije i automatizacija](https://quantex.rs/usluge/web-aplikacije): Zakazivanje, korisnički nalozi, interni alati, integracije i AI automatizacija samo kada biznis ima konkretnu potrebu. Cena i rok zavise od obima.
+- [AI asistent za Instagram poruke](https://quantex.rs/usluge/ai-asistent-za-poruke): Mesečna usluga koja odgovara na Instagram poruke klijenata na osnovu podataka o biznisu (usluge, cene, radno vreme, česta pitanja), dogovara termine, šalje potrebne informacije i čuva podatke o upitima. Akcijska cena €70 mesečno do 31. decembra 2026, redovna cena €150 mesečno. Nema cene postavljanja ni ugovora na određeni period, otkazivanje kad klijent želi. Potreban je Instagram nalog Business ili Creator povezan sa Facebook stranicom. Nema garancije broja upita, termina ili zarade.
 
 ## Principi saradnje
 
@@ -48,12 +48,12 @@ Quantex preuzima digitalni deo rada kako bi se klijent bavio svojim zanatom, spo
 - [Električar Pančevo](https://elektricarpancevo.rs): Dizajn, izrada i SEO sajta za lokalnog električara iz Pančeva.
 - [Astro7Spells](https://astro7spell.in.rs): Dizajn, izrada i SEO sajta astrologa sa besplatnim kalkulatorom natalne karte i zakazivanjem tumačenja.
 
-Pregled projekata: https://quantex.rs/case-studies.html
+Pregled projekata: https://quantex.rs/case-studies
 
 ## Praktični sadržaj
 
-- [Cenovnik](https://quantex.rs/cenovnik.html)
-- [Vodič od ideje do sajta](https://quantex.rs/vodic.html)
+- [Cenovnik](https://quantex.rs/cenovnik)
+- [Vodič od ideje do sajta](https://quantex.rs/vodic)
 - [Blog za male i samostalne biznise](https://quantex.rs/blog/)
 
 ## Kontakt
