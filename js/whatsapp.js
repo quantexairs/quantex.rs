@@ -19,16 +19,21 @@
     panel: 'WhatsApp poruka za Quantex',
     name: 'Quantex',
     sub: 'WhatsApp',
-    greeting: 'Zdravo! Izaberi temu i WhatsApp se otvara sa već napisanom porukom.'
+    greeting: 'Zdravo! Šta ti treba? Izaberi temu i WhatsApp se otvara sa već napisanom porukom.'
   };
   // topic: the id sent to PostHog. label: what the visitor sees. message: first person, starts by naming Quantex.
   var TOPICS = [
-    { topic: 'automate_process', label: 'Želim da automatizujem proces', message: 'Zdravo, Quantex! Želim da automatizujem jedan proces u svom poslovanju.' },
-    { topic: 'ai_assistant', label: 'Treba mi AI četbot ili asistent', message: 'Zdravo, Quantex! Treba mi AI četbot ili asistent za moj sajt ili za poruke klijenata.' },
-    { topic: 'project_cost', label: 'Koliko košta automatizacija', message: 'Zdravo, Quantex! Želim da saznam koliko košta projekat automatizacije.' },
-    { topic: 'book_call', label: 'Želim da zakažem kratak poziv', message: 'Zdravo, Quantex! Želim da zakažem kratak poziv.' },
+    { topic: 'new_website', label: 'Želim novi veb sajt', message: 'Zdravo, Quantex! Želim novi veb sajt.' },
+    { topic: 'seo_aeo', label: 'Želim SEO i AEO optimizaciju', message: 'Zdravo, Quantex! Želim SEO i AEO optimizaciju za svoj sajt.' },
+    { topic: 'ads', label: 'Želim reklame (Meta, Google)', message: 'Zdravo, Quantex! Želim da pokrenem reklame na Meta ili Google platformi.' },
+    { topic: 'social_media', label: 'Želim vođenje društvenih mreža', message: 'Zdravo, Quantex! Želim da mi vodite društvene mreže i sadržaj.' },
+    { topic: 'ai_assistant', label: 'Želim AI asistenta za poruke', message: 'Zdravo, Quantex! Zanima me AI asistent za Instagram poruke.' },
+    { topic: 'idea', label: 'Imam ideju za biznis', message: 'Zdravo, Quantex! Imam ideju za biznis i zanima me kako možete da pomognete.' },
     { topic: 'other', label: 'Drugo pitanje', message: 'Zdravo, Quantex! Imam drugo pitanje.' }
   ];
+  // The panel opens by itself once per visit, after this delay, unless the visitor closed it already.
+  var AUTO_OPEN_MS = 5000;
+  var DISMISS_KEY = 'qx_wa_dismissed';
 
   var REF_KEY = 'qx_wa_ref';
   var ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // no 0, O, 1, I
@@ -161,19 +166,27 @@
       links.forEach(function (a) { a.href = href(a.getAttribute('data-message'), ref); });
       return ref;
     }
-    function open() {
+    function open(auto) {
       stamp();
       panel.hidden = false;
       fab.setAttribute('aria-expanded', 'true');
-      links[0].focus({ preventScroll: true });
+      if (!auto) links[0].focus({ preventScroll: true }); // never steal focus when it opens by itself
+      if (typeof window.qxTrack === 'function') window.qxTrack('whatsapp_panel_open', { trigger: auto ? 'auto' : 'click' });
     }
     function close(returnFocus) {
       if (panel.hidden) return;
+      try { sessionStorage.setItem(DISMISS_KEY, '1'); } catch (e) { /* ignore */ }
       panel.hidden = true;
       fab.setAttribute('aria-expanded', 'false');
       if (returnFocus) fab.focus({ preventScroll: true });
     }
-    fab.addEventListener('click', function () { if (panel.hidden) open(); else close(true); });
+    fab.addEventListener('click', function () { if (panel.hidden) open(false); else close(true); });
+    var dismissed = false;
+    try { dismissed = sessionStorage.getItem(DISMISS_KEY) === '1'; } catch (e) { /* ignore */ }
+    if (!dismissed) setTimeout(function () {
+      var b = document.getElementById('consent');
+      if (panel.hidden && !(b && !b.hidden)) open(true); // wait out the cookie banner: no popup on top of it
+    }, AUTO_OPEN_MS);
     x.addEventListener('click', function () { close(true); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) close(true); });
     document.addEventListener('click', function (e) { if (!panel.hidden && !wrap.contains(e.target)) close(false); });

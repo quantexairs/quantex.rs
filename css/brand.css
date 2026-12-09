@@ -240,3 +240,10 @@ body { background: var(--bg-base); color: var(--text-primary); }
   .explainer-grid { grid-template-columns: 1fr; }
   .explainer-frame { border-radius: 14px; }
 }
+
+/* Instagram u footeru */
+.site-footer .footer-social-link { display: inline-flex; align-items: center; gap: .5rem; margin-top: .9rem; color: #c9d3e6; font-size: .9rem; font-weight: 600; text-decoration: none; transition: color .15s ease; }
+.site-footer .footer-social-link svg { flex: 0 0 auto; }
+.site-footer .footer-social-link span { font-style: normal; }
+.site-footer .footer-social-link:hover { color: #fff; }
+.site-footer .footer-brand .footer-contact-link { display: block; }
