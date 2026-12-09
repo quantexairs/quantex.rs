@@ -2,7 +2,7 @@
 
 ## Projekat
 
-Staticki sajt za Quantex, digitalnog partnera za samostalne i male biznise. Sajt je na srpskom. Repo je privatan, `kecmanfilip/quantex.rs` (stari javni `quantexairs/quantex.rs` se ne koristi), a sajt objavljuje Cloudflare Pages, projekat `quantex-rs`, na svaki push na `main`. Build komanda kopira samo fajlove sajta u `dist/`, pa `CLAUDE.md` i ostalo nisu javni; novi fajl ili folder u korenu sajta treba dodati u build komandu u Cloudflare podesavanjima. `_headers` postavlja HTTP zaglavlja (npr. noindex). Nema framework-a, CMS-a ni package manager-a u samom repou.
+Staticki sajt za Quantex, digitalnog partnera za samostalne i male biznise. Sajt je na srpskom. Repo je privatan, `kecmanfilip/quantex.rs` (stari javni `quantexairs/quantex.rs` se ne koristi), a sajt objavljuje Cloudflare Pages, projekat `quantex-rs`, na svaki push na `main`. Build komanda je `bash build.sh`: kopira sajt u `dist/` bez `CLAUDE.md`, `*.md`, `CNAME`, `tools/` i samog `build.sh`. Fajl koji ne sme da bude javan dodati u listu izuzetaka u `build.sh`. `_headers` postavlja HTTP zaglavlja (keširanje, sigurnost, noindex), `_redirects` vodi stare adrese (AI automatizacija, /en/) na sadašnje stranice; obrisana ili preimenovana stranica dobija red u `_redirects`. Nema framework-a, CMS-a ni package manager-a u samom repou.
 
 ## Pozicioniranje, ne menjati bez odluke korisnika
 
